@@ -1,5 +1,7 @@
 # CappyVariant – różne wersje zadań z kluczem
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyVariant na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyvariant/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyVariant/**
 
 Narzędzie dla nauczyciela. Wybierasz zadania, a każda grupa albo każda osoba dostaje inne liczby. Klucz z rozwiązaniami powstaje sam.
