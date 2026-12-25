@@ -1,4 +1,4 @@
-/* KapiVariant – własny parser wzorów (bez eval) i losowanie wariantów; działa też w Node */
+/* CappyVariant – własny parser wzorów (bez eval) i losowanie wariantów; działa też w Node */
 (function (g) {
   'use strict';
   const W = {}, EPS = 1e-9, KT = g.KT || (typeof require !== 'undefined' ? require('./kapi-tool.js') : null), blad = (pl, en) => { const e = new Error(pl + '|' + en); e.wzor = true; return e; }, cz = x => String(x).replace(/\|/g, '¦').slice(0, 40);

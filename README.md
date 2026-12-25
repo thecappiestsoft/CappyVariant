@@ -1,6 +1,6 @@
-# KapiVariant – różne wersje zadań z kluczem
+# CappyVariant – różne wersje zadań z kluczem
 
-**Aplikacja: https://app.cappysoft.pl/KapiVariant/**
+**Aplikacja: https://app.cappysoft.pl/CappyVariant/**
 
 Narzędzie dla nauczyciela. Wybierasz zadania, a każda grupa albo każda osoba dostaje inne liczby. Klucz z rozwiązaniami powstaje sam.
 

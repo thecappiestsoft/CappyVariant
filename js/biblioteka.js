@@ -1,4 +1,4 @@
-/* KapiVariant – gotowe szablony: [id, przedmiot, klasa, dział, treść pl|en, parametry, wzór, jednostka, miejsca, warunki, błędne odpowiedzi] */
+/* CappyVariant – gotowe szablony: [id, przedmiot, klasa, dział, treść pl|en, parametry, wzór, jednostka, miejsca, warunki, błędne odpowiedzi] */
 (function (g) {
   'use strict';
   const B = g.BIB = {}, C = 'wynik % 1 == 0'; B.przedmioty = { mat: 'Matematyka|Maths', fiz: 'Fizyka|Physics', chem: 'Chemia|Chemistry', geo: 'Geografia|Geography', inne: 'Inne|Other' };
